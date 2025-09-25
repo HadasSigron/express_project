@@ -1,0 +1,25 @@
+{
+  "name": "express_project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HadasSigron/express_project.git"
+  },
+  "author": "Shira",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/HadasSigron/express_project/issues"
+  },
+  "homepage": "https://github.com/HadasSigron/express_project#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "uuid": "^8.3.2"
+  }
+}
